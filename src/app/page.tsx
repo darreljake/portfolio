@@ -2,6 +2,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { profile, projects } from "@/data/projects";
 import { credentials } from "@/data/credentials";
+import { skillGroups } from "@/data/skills";
 import ProjectCarousel from "@/components/ProjectCarousel";
 
 const certifications = credentials.filter((c) => c.category === "Certifications");
@@ -88,6 +89,34 @@ export default function Home() {
             </Link>
           </div>
           <ProjectCarousel projects={projects} />
+        </section>
+
+        <section className="flex flex-col gap-6">
+          <h2 className="font-[family-name:var(--font-heading)] text-2xl font-medium text-foreground">
+            Skills
+          </h2>
+          <div className="grid grid-cols-1 gap-6 sm:grid-cols-2">
+            {skillGroups.map((group) => (
+              <div
+                key={group.category}
+                className="flex flex-col gap-3 rounded-lg border border-card-border bg-card p-6 shadow-sm"
+              >
+                <h3 className="font-[family-name:var(--font-heading)] text-base font-medium text-foreground">
+                  {group.category}
+                </h3>
+                <div className="flex flex-wrap gap-2">
+                  {group.skills.map((skill) => (
+                    <span
+                      key={skill}
+                      className="rounded-full border border-card-border px-3 py-1 text-xs font-medium text-ink-muted"
+                    >
+                      {skill}
+                    </span>
+                  ))}
+                </div>
+              </div>
+            ))}
+          </div>
         </section>
       </main>
     </div>
