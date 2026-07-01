@@ -104,6 +104,49 @@ export const projects: Project[] = [
       "Data Organization & Reporting",
       "Web App",
     ],
+    image: "/projects/klaro/mockup-dashboard.png",
+    gallery: [
+      {
+        src: "/projects/klaro/mockup-dashboard.png",
+        caption:
+          "Daily workspace dashboard — student/section counts at a glance, plus an auto-generated open-tasks list (e.g. sections missing today's attendance) so nothing recurring falls through the cracks.",
+      },
+      {
+        src: "/projects/klaro/mockup-students.png",
+        caption:
+          "Student master database — paste or upload a class list to instantly check intake completeness per section, with a live donut chart of complete/missing/no-intake records.",
+      },
+      {
+        src: "/projects/klaro/mockup-attendance.png",
+        caption:
+          "Attendance — per-section daily logging with an offline buffer, so records still get captured when the connection drops and sync automatically once it's back.",
+      },
+      {
+        src: "/projects/klaro/mockup-submissions.png",
+        caption:
+          "Submission tracking — activity-based monitoring for missing, late, and unchecked work, with optional one-click Google Classroom activity creation and import.",
+      },
+      {
+        src: "/projects/klaro/mockup-grades.png",
+        caption:
+          "Grade monitoring — class record per section/subject/quarter with DepEd-aligned WW/PT/Exam weighting templates for every track (SSHS, K12, TechPro, Work Immersion, and more).",
+      },
+      {
+        src: "/projects/klaro/mockup-reports.png",
+        caption:
+          "SF1/SF2 report readiness — every section checked for approved, pending, and missing-detail records before export, so the official DepEd forms come out clean the first time.",
+      },
+      {
+        src: "/projects/klaro/mockup-generator.png",
+        caption:
+          "AI academic generator — a guided 7-step pipeline (topic intake → curriculum map → weekly learning plans → modules → tests) that turns a DepEd curriculum guide into teacher-ready output.",
+      },
+      {
+        src: "/projects/klaro/mockup-settings.png",
+        caption:
+          "Workspace settings — school year, section, and subject configuration, plus Google Classroom connection and shareable intake links, all in one hub.",
+      },
+    ],
     aiAssisted: true,
   },
 ];
