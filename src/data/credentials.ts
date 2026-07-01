@@ -114,6 +114,7 @@ export const credentials: Credential[] = [
     issuer: "Anthropic Education",
     date: "June 2026",
     category: "Certifications",
+    certificateImage: "/credentials/claude-101-certificate.jpg",
     link: "https://verify.skilljar.com/c/ryvqv4vxxi63",
   },
   {
@@ -121,6 +122,7 @@ export const credentials: Credential[] = [
     issuer: "Anthropic Education",
     date: "June 2026",
     category: "Certifications",
+    certificateImage: "/credentials/ai-fluency-framework-foundations-certificate.jpg",
     link: "https://verify.skilljar.com/c/2vveavtnczk8",
   },
   {
@@ -128,6 +130,7 @@ export const credentials: Credential[] = [
     issuer: "Cisco",
     date: "2026",
     category: "Certifications",
+    certificateImage: "/credentials/cisco-intro-modern-ai-certificate.jpg",
     link: "https://www.credly.com/badges/7b9b86f8-713c-4123-b9d5-92cf3afe4fc4/public_url",
   },
   {
@@ -135,6 +138,7 @@ export const credentials: Credential[] = [
     issuer: "Amazon Ads Academy",
     date: "2026",
     category: "Certifications",
+    certificateImage: "/credentials/amazon-dsp-certification-certificate.jpg",
     link: "https://advertising.amazon.com/academy/student/path/1532/amazon-dsp-certification",
   },
   {
@@ -142,6 +146,7 @@ export const credentials: Credential[] = [
     issuer: "Amazon Ads Academy",
     date: "2026",
     category: "Certifications",
+    certificateImage: "/credentials/amazon-dsp-advanced-certification-certificate.jpg",
     link: "https://advertising.amazon.com/academy/student/path/6635/amazon-dsp-advanced-certification",
   },
   {
@@ -149,6 +154,7 @@ export const credentials: Credential[] = [
     issuer: "Amazon Ads Academy",
     date: "2026",
     category: "Certifications",
+    certificateImage: "/credentials/amazon-sponsored-ads-certification-certificate.jpg",
     link: "https://advertising.amazon.com/academy/student/path/1535/amazon-sponsored-ads-certification",
   },
   {
@@ -156,6 +162,7 @@ export const credentials: Credential[] = [
     issuer: "Amazon Ads Academy",
     date: "2026",
     category: "Certifications",
+    certificateImage: "/credentials/amazon-sponsored-ads-advanced-certification-certificate.jpg",
     link: "https://advertising.amazon.com/academy/student/path/61496/amazon-sponsored-ads-advanced-certification",
   },
 ];
